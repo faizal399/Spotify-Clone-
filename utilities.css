@@ -1,0 +1,148 @@
+/* utilities Classes */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+.flex {
+  display: flex;
+}
+.justify-center {
+  justify-content: center;
+}
+.item-center {
+  align-items: center;
+} 
+.border {
+  border: 2px solid red;
+  margin: 3px;
+}
+
+.bg-black {
+  background: #000;
+  color: white;
+}
+.invert {
+  filter: invert(1);
+}
+.bg-gray {
+  background: #212121;
+}
+.m-1 {
+  margin: 5px 0 8px 0;
+}
+.rounded {
+  border-radius: 7px;
+}
+.p-1 {
+  padding: 10px;
+}
+.c-pointer {
+  cursor: pointer;
+}
+
+/* media query */
+
+@media (min-width: 768px) and (max-width: 1040px) {
+  .left {
+    position: absolute;
+    top: 80px;
+    bottom: 0;
+    z-index: 20;
+    left: 0;
+    transition: transform 0.3s ease-in-out;  
+    transform: translateX(-100%);
+  }
+
+  .right {
+    width: 100%;
+    position: relative;
+    /* flex-direction: column; */
+  }
+  .playbar {
+    width: 100%;
+    height: 25%;
+  }
+
+  .show {
+    transform: translateX(0);
+    top: 80px;
+    width: 50%;
+    height: 100%;
+  }
+  .header {
+    position: sticky;
+    width: 100%;
+    top: 0;
+
+    z-index: 10;
+  }
+  .footer {
+    display: none;
+  }
+}
+
+@media (min-width: 320px) and (max-width: 767px) {
+  .left {
+    position: absolute;
+    top: 80px;
+    bottom: 0;
+    z-index: 20;
+    left: -10%;
+    transition: transform 0.3s ease-in-out;  
+    transform: translateX(-100%);
+  }
+  .left h2{
+    display: none;
+  }
+
+  .right {
+    width: 100%;
+    padding-bottom: 100px;
+    position: relative;
+    /* flex-direction: column; */
+  }
+  .playbar {
+    width: 100%;
+    height: 25%;
+  }
+
+  .show {
+    transform: translateX(14%);
+    top: 74px;
+    width: 70%;
+    height: 100%;
+  }
+  .show h2{
+    display: inline;
+  }
+  .header {
+    position: sticky;
+    width: 100%;
+    top: 0;
+    z-index: 30;
+  }
+  .footer {
+    display: none;
+  }
+  .playnow {
+    /* visibility: hidden; */
+    display: none;
+  }
+  .song-buttons {
+    bottom: 7%;
+    position: fixed;
+    left: 40%;
+  }
+  .info {
+    width: 100%;
+  }
+  .randomcontainer {
+    bottom: 10%;
+    position: fixed;
+
+    left: 15%;
+  }
+  .volumebtn {
+    top: 70%;
+    right: 25%;
+  }
+}

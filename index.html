@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://sets.hugeicons.com/YOUR-SET-ID.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="/spotify.ico" type="image/x-icon">
+    <link rel="stylesheet" href="utilities.css">
+    <title>Spotify Clone</title>
+</head>
+
+<body>
+    <div class="container flex bg-black">
+
+        <div class="left  bg-black">
+            <div class="home bg-gray rounded m-1 p-1">
+                <div class="logo"><img class="invert" src="/images/fulllogo.svg" alt="logo"></div>
+                <ul>
+                    <li class="left-list flex c-pointer"><img class="invert" src="/images/home.svg" alt="home">Home</li>
+                    <li class="left-list flex c-pointer"><img class="invert" src="/images/search.svg"
+                            alt="Search">Search</li>
+                </ul>
+            </div>
+            <div class="library bg-gray rounded m-1 p-1"> 
+                <div class="heading">
+                    <img class="invert" src="/images/playlist.svg" alt="playlist">
+                    <h2>Your library</h2>
+                </div>
+                <div class="leftplaylist">
+
+                    <h1 class="temporary-text">Select the song</h1>
+                    <ul>
+
+                    </ul>
+                </div>
+                <div class="footer">
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/">
+                            <span>Legal</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/safetyandprivacy/">
+                            <span>Safety &amp; Privacy Center</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/privacy-policy/">
+                            <span>Privacy Policy</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/cookies-policy/">
+                            <span>Cookies</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3">
+                            <span>About Ads</span>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="right m-1 p-1">
+            <div class="header rounded bg-gray">
+                <div class="nav">
+                    <div class="menu"><img class="invert " src="/images/hamburger.svg" alt=""></div>
+                </div>
+                <div class="buttons">
+
+                    <button class="sign-upbtn">SignUp</button>
+                    <button class="log-inbtn">Log in</button>
+                </div>
+            </div>
+
+            <div class="spotify-playlist m-1">
+                <h1 class="m-1">Spotify Playlists</h1>
+                <div class="playlist">
+
+                    <!-- <div class="cardContainer">
+                        <div class="card">
+                            <div class="playbtn">
+                                <img src="/images/play-svgrepo-com.svg" alt="">
+                            </div>
+                            <img src="/images/song for a reason.jpeg" alt="">
+                            <h2>For A Reason</h2>
+                            <p>Karan Aujla,Ikky</p>
+                        </div>
+                    </div> -->
+
+                </div>
+            </div>
+
+            <div class="spotify-playlist m-1">
+                <h1 class="m-1">Artists</h1>
+                <div class=" artists-playlist">
+
+                    <div class="Artists-Container">
+
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+
+    <div class="playbar">
+        <div class="seekbar-container">
+            <input type="range" id="seekbar" value="0" min="0" max="100">
+        </div>
+        <div class="songinfo">
+            <div class="songtitle"></div>
+            <div class="songtime">
+
+            </div>
+        </div>
+        <div class=" song-buttons">
+
+            <img class="previousbtn invert c-pointer" src="/images/prevsong.svg" alt="Prevoius">
+            <img class="play-pause-btn invert c-pointer" src="/images/play.svg" alt="Play">
+            <img class="nextbtn invert c-pointer" src="/images/nextsong.svg" alt="Next">
+        </div>
+        <div class="randomcontainer"><button class="randombtn"><img src="/images/shuffle-stroke-rounded.svg"
+                    alt=" shuffle"></button></div>
+        <div class="volumebtn">
+            <input type="range" name="" id="volume-slider" min="0" max="1" step="0.1" value="1">
+            <button class="mutebutton">
+                <img class="unmute" src="/images/volume-high-stroke-rounded.svg" alt="">
+                <img class="mute" src="/images/volume-mute-02-stroke-rounded.svg" alt="">
+
+            </button>
+        </div>
+    </div>
+
+    </div>
+
+    <!-- for adding songs -->
+    <script src="/songs.js"></script>
+    <!-- For all logical perpuse -->
+    <script src="/script.js"></script>
+
+</body>
+
+</html>
